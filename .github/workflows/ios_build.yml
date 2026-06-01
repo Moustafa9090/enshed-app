@@ -34,6 +34,13 @@ jobs:
     - name: Install Project Dependencies
       run: flutter pub get
 
-    # 5. أمر بناء الأيفون السحري للتأكد إن الكود سليم 100% ومفيهوش كراشات
-    - name: Build iOS App
-      run: flutter build ios --no-codesign
+    # 5. التعديل هنا: أمر بناء نسخة الأيفون الحقيقية بصيغة أرشيف (بدون تشفير)
+    - name: Build iOS Archive
+      run: flutter build ipa --no-codesign
+
+    # 6. إضافة خطوة الرفع السحرية عشان تقدر تحمل ملف الـ IPA من جيت هاب
+    - name: Upload IPA Artifact
+      uses: actions/upload-artifact@v4
+      with:
+        name: Enshed-iOS-App
+        path: build/ios/ipa/*.ipa
