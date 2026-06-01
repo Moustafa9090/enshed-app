@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "baherName": "البحر الرابع",
+    "title": "اشرب شراب أهل الصفا",
+    "txtPath": "assets/files/seafour/poem_1.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seafour/poem_1_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seafour/poem_1_b.mp3" }
+    ]
+  },
+  {
+    "id": 2,
+    "baherName": "البحر الرابع",
+    "title": "كأسى ملى ولقد جلى من صرف راحي",
+    "txtPath": "assets/files/seafour/poem_2.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seafour/poem_2_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seafour/poem_2_b.mp3" }
+    ]
+  }
+]

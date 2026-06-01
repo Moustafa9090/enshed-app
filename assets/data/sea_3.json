@@ -1,0 +1,103 @@
+[
+  {
+    "id": 1,
+    "baherName": "البحر الثالث",
+    "title": "من قصيدة البردة",
+    "txtPath": "assets/files/seathree/poem_1.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seathree/poem_1_a.mp3" }
+    ]
+  },
+  {
+    "id": 2,
+    "baherName": "البحر الثالث",
+    "title": "ما لذة العيش إلا صحبة الفقرا",
+    "txtPath": "assets/files/seathree/poem_2.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seathree/poem_2_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seathree/poem_2_b.mp3" },
+      { "name":"الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seathree/poem_2_c.mp3" },
+      { "name":"الطابع الرابع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seathree/poem_2_d.mp3" }
+    ]
+  },
+  {
+    "id": 3,
+    "baherName": "البحر الثالث",
+    "title": "مـا دُمـْــتُ بـَـيـْـنَ يـَـدَيـْـكـُـمْ (سيدى على وفا)",
+    "txtPath": "assets/files/seathree/poem_3.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seathree/poem_3_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seathree/poem_3_b.mp3" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seathree/poem_3_c.m4a" }
+    ]
+  },
+  {
+    "id": 4,
+    "baherName": "البحر الثالث",
+    "title": "رضاك خير من الدنيا وما فيها",
+    "txtPath": "assets/files/seathree/poem_4.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seathree/poem_4_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seathree/poem_4_b.mp3" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seathree/poem_4_c.m4a" },
+      { "name":"الطابع الرابع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seathree/poem_4_d.m4a" },
+      { "name":"الطابع الخامس", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seathree/poem_4_e.m4a" }
+    ]
+  },
+    {
+    "id": 5,
+    "baherName": "البحر الثالث",
+    "title": "يا آل طه عليكم حملتي حسبت",
+    "txtPath": "assets/files/seathree/poem_5.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seathree/poem_5_a.mp3" }
+    ]
+  },
+    {
+    "id": 6,
+    "baherName": "البحر الثالث",
+    "title": "هذا الحبيب مع الأحباب قد حضرا",
+    "txtPath": "assets/files/seathree/poem_6.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seathree/poem_6_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seathree/poem_6_b.mp3" }
+    ]
+  },
+    {
+    "id": 7,
+    "baherName": "البحر الثالث",
+    "title": "ﻳﺎ ﻧﻔﺲ ﻧﻠﺖ ﺍﻟﻤﻨﻰ ﻓﺎﺳﺘﺒﺸﺮﻱ ﻭﺳﻠﻲ",
+    "txtPath": "assets/files/seathree/poem_7.txt",
+    "audioVariants": []
+  },
+    {
+    "id": 8,
+    "baherName": "البحر الثالث",
+    "title": "تحيا بكم كل أرض تنزلون بها",
+    "txtPath": "assets/files/seathree/poem_8.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seathree/poem_8_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seathree/poem_8_b.mp3" }
+    ]
+  },
+    {
+    "id": 9,
+    "baherName": "البحر الثالث",
+    "title": "ما بينَ مُعْتَرَكِ الأحداقِ والمُهَجِ",
+    "txtPath": "assets/files/seathree/poem_9.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seathree/poem_9_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seathree/poem_9_b.mp3" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seathree/poem_9_c.mp3" },
+      { "name": "الطابع الرابع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seathree/poem_9_d.m4a" },
+      { "name": "الطابع الخامس", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seathree/poem_9_e.mp3" }
+    ]
+  },
+    {
+    "id": 10,
+    "baherName": "البحر الثالث",
+    "title": "صلي الإله علي النور الذي ظهرا",
+    "txtPath": "assets/files/seathree/poem_10.txt",
+    "audioVariants": []
+  }
+]

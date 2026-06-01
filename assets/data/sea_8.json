@@ -1,0 +1,108 @@
+[
+  {
+    "id": 1,
+    "baherName": "البحر الثامن",
+    "title": "يا من يرانى ولا أراه",
+    "txtPath": "assets/files/seaeight/poem_1.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaeight/poem_1_a.m4a" }
+    ]
+  },
+  {
+    "id": 2,
+    "baherName": "البحر الثامن",
+    "title": "وقد أتيتُ الحمى بذلٍ",
+    "txtPath": "assets/files/seaeight/poem_2.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaeight/poem_2_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaeight/poem_2_b.mp3" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaeight/poem_2_c.mp3" },
+      { "name": "الطابع الرابع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaeight/poem_2_d.mp3" },
+      { "name": "الطابع الخامس", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaeight/poem_2_e.mp3" },
+      { "name": "الطابع السادس", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaeight/poem_2_f.mp3" }
+
+    ]
+  },
+  {
+    "id": 3,
+    "baherName": "البحر الثامن",
+    "title": "إذا رضوا بى أهلُ الوصالِ",
+    "txtPath": "assets/files/seaeight/poem_3.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaeight/poem_3_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaeight/poem_3_b.mp3" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaeight/poem_3_c.mp3" },
+      { "name": "الطابع الرابع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaeight/poem_3_d.mp3" },
+      { "name": "الطابع الخامس", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaeight/poem_3_e.mp3" }
+    ]
+  },
+  {
+    "id": 4,
+    "baherName": "البحر الثامن",
+    "title": "عيدوا على الوصال عيدوا",
+    "txtPath": "assets/files/seaeight/poem_4.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaeight/poem_4_a.m4a" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaeight/poem_4_b.mp3" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaeight/poem_4_c.mp3" },
+      { "name": "الطابع الرابع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaeight/poem_4_d.mp3" }
+    ]
+  },
+    {
+    "id": 5,
+    "baherName": "البحر الثامن",
+    "title": "إن شئت أن تبلغ المرام",
+    "txtPath": "assets/files/seaeight/poem_5.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaeight/poem_5_a.mp3" }
+    ]
+  },
+    {
+    "id": 6,
+    "baherName": "البحر الثامن",
+    "title": "لولاك يا زينة الوجودِ",
+    "txtPath": "assets/files/seaeight/poem_6.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaeight/poem_6_a.m4a" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaeight/poem_6_b.mp3" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaeight/poem_6_c.mp3" },
+      { "name": "الطابع الرابع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaeight/poem_6_d.mp3" },
+      { "name": "الطابع الخامس", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaeight/poem_6_e.m4a" }
+    ]
+  },
+    {
+    "id": 7,
+    "baherName": "البحر الثامن",
+    "title": "إن قيل زرتم بما رجعتم",
+    "txtPath": "assets/files/seaeight/poem_7.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaeight/poem_7_a.amr" }
+    ]
+  },
+    {
+    "id": 8,
+    "baherName": "البحر الثامن",
+    "title": "ساقي الحميا عرج عليا",
+    "txtPath": "assets/files/seaeight/poem_8.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaeight/poem_8_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaeight/poem_8_b.mp3" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaeight/poem_8_c.mp3" },
+      { "name": "الطابع الرابع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaeight/poem_8_d.mp3" },
+      { "name": "الطابع الخامس", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaeight/poem_8_e.m4a" },
+      { "name": "الطابع السادس", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaeight/poem_8_f.mp3" }
+    ]
+  },
+    {
+    "id": 9,
+    "baherName": "البحر الثامن",
+    "title": "سافِر ولا تجزَع واركن إلي",
+    "txtPath": "assets/files/seaeight/poem_9.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaeight/poem_9_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaeight/poem_9_b.mp3" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaeight/poem_9_c.mp3" },
+      { "name": "الطابع الرابع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaeight/poem_9_d.mp3" }
+    ]
+  }
+]

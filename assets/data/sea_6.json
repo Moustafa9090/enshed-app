@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "baherName": "البحر السادس",
+    "title": "رب هب لي المتــــــاب حتى أتوب",
+    "txtPath": "assets/files/seasix/poem_1.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seasix/poem_1_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seasix/poem_1_b.mp3" }
+    ]
+  },
+  {
+    "id": 2,
+    "baherName": "البحر السادس",
+    "title": "الزم الباب إن عشقت الجمال",
+    "txtPath": "assets/files/seasix/poem_2.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seasix/poem_2_a.mp3" }
+    ]
+  },
+  {
+    "id": 3,
+    "baherName": "البحر السادس",
+    "title": "شاهدوه وقد تجلى فغابوا",
+    "txtPath": "assets/files/seasix/poem_3.txt",
+    "audioVariants": []
+  },
+  {
+    "id": 4,
+    "baherName": "البحر السادس",
+    "title": "طاب شرب المدام فى الخلوات",
+    "txtPath": "assets/files/seasix/poem_4.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seasix/poem_4_a.mp3" }
+    ]
+  },
+    {
+    "id": 5,
+    "baherName": "البحر السادس",
+    "title": "تِهْ دَلاَلاً فأَنْتَ أهْلٌ لِذَاكا",
+    "txtPath": "assets/files/seasix/poem_5.txt",
+    "audioVariants": []
+  },
+    {
+    "id": 6,
+    "baherName": "البحر السادس",
+    "title": "سكر الصب من هواك فغني",
+    "txtPath": "assets/files/seasix/poem_6.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seasix/poem_6_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seasix/poem_6_b.mp3" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seasix/poem_6_c.mp3" },
+      { "name": "الطابع الرابع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seasix/poem_6_d.m4a" },
+      { "name": "الطابع الخامس", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seasix/poem_6_e.mp3" },
+      { "name": "الطابع السادس", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seasix/poem_6_f.mp3" }
+    ]
+  },
+    {
+    "id": 7,
+    "baherName": "البحر السادس",
+    "title": "عزل العازلون فيك ولاموا",
+    "txtPath": "assets/files/seasix/poem_7.txt",
+    "audioVariants": []
+  }
+]

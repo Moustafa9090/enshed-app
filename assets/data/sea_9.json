@@ -1,0 +1,450 @@
+[
+      {
+    "id": 1,
+    "baherName": "البحر التاسع",
+    "title": "يا رب أنت إلهي",
+    "txtPath": "assets/files/seanine/poem_1.txt",
+    "audioVariants": []
+  },
+  {
+    "id": 2,
+    "baherName": "البحر التاسع",
+    "title": "أبهجر أحبابي أنام",
+    "txtPath": "assets/files/seanine/poem_2.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_2_a.m4a" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_2_b.mp3" }
+    ]
+  },
+  {
+    "id": 3,
+    "baherName": "البحر التاسع",
+    "title": "هيا بنا هيا بنا",
+    "txtPath": "assets/files/seanine/poem_3.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_3_a.mp3" }
+    ]
+  },
+  {
+    "id": 4,
+    "baherName": "البحر التاسع",
+    "title": "لما بدا منك القبول",
+    "txtPath": "assets/files/seanine/poem_4.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_4_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_4_b.mp3" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_4_c.mp3" },
+      { "name": "الطابع الرابع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_4_d.mp3" },
+      { "name": "الطابع الخامس", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_4_e.mp3" },
+      { "name": "الطابع السادس", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_4_f.m4a" },
+      { "name": "الطابع السابع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_4_g.mp3" },
+      { "name": "الطابع الثامن", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_4_h.mp3" },
+      { "name": "الطابع التاسع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_4_j.mp3" },
+      { "name": "الطابع العاشر", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_4_k.mp3" }
+    ]
+  },
+    {
+    "id": 5,
+    "baherName": "البحر التاسع",
+    "title": "أنتمْ فروضي ونفلي",
+    "txtPath": "assets/files/seanine/poem_5.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_5_a.mp3" }
+    ]
+  },
+    {
+    "id": 6,
+    "baherName": "البحر التاسع",
+    "title": "يا مجلي القمر بالنور",
+    "txtPath": "assets/files/seanine/poem_6.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_6_a.m4a" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_6_b.mp3" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_6_c.m4a" },
+      { "name": "الطابع الرابع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_6_d.mp3" }
+    ]
+  },
+    {
+    "id": 7,
+    "baherName": "البحر التاسع",
+    "title": "كن على مولاك معتمدا",
+    "txtPath": "assets/files/seanine/poem_7.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_7_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_7_b.mp3" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_7_c.mp3" },
+      { "name": "الطابع الرابع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_7_d.mp3" },
+      { "name": "الطابع الخامس", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_7_e.mp3" }
+    ]
+  },
+    {
+    "id": 8,
+    "baherName": "البحر التاسع",
+    "title": "أهل الطريق أهل انكسار",
+    "txtPath": "assets/files/seanine/poem_8.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_8_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_8_b.mp3" }
+    ]
+  },
+    {
+    "id": 9,
+    "baherName": "البحر التاسع",
+    "title": "لله رجال قد صبروا",
+    "txtPath": "assets/files/seanine/poem_9.txt",
+    "audioVariants": []
+  },
+    {
+    "id": 10,
+    "baherName": "البحر التاسع",
+    "title": "نهونى عنك عزالى",
+    "txtPath": "assets/files/seanine/poem_10.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_10a.mp3" }
+    ]
+  },
+  {
+    "id": 11,
+    "baherName": "البحر التاسع",
+    "title": "سلبت ليلى منى العقل",
+    "txtPath": "assets/files/seanine/poem_11.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_11_a.m4a" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_11_b.mp3" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_11_c.mp3" },
+      { "name": "الطابع الرابع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_11_d.mp3" },
+      { "name": "الطابع الخامس", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_11_e.m4a" },
+      { "name": "الطابع السادس", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_11_f.mp3" },
+      { "name": "الطابع السابع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_11_g.mp3" },
+      { "name": "الطابع الثامن", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_11_h.m4a" },
+      { "name": "الطابع التاسع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_11_j.m4a" },
+      { "name": "الطابع العاشر", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_11_k.mp3" }
+    ]
+  },
+  {
+    "id": 12,
+    "baherName": "البحر التاسع",
+    "title": "كم للهادى فضل يحمد",
+    "txtPath": "assets/files/seanine/poem_12.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_12_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_12_b.mp3" },
+      { "name":"الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_12_c.mp3"}
+    ]
+  },
+  {
+    "id": 13,
+    "baherName": "البحر التاسع",
+    "title": "يارسول الله مالى",
+    "txtPath": "assets/files/seanine/poem_13.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_13_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_13_ b.mp3" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_13_c.mp3" },
+      { "name": "الطابع الرابع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_13_d.mp3"}
+    ]
+  },
+    {
+    "id": 14,
+    "baherName": "البحر التاسع",
+    "title": "للهدى حقا دعانا",
+    "txtPath": "assets/files/seanine/poem_14.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_14_a.mp3" }
+    ]
+  },
+    {
+    "id": 15,
+    "baherName": "البحر التاسع",
+    "title": "مَن يَهِم في جمالِي",
+    "txtPath": "assets/files/seanine/poem_15.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_15_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_15_b.mp3" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_15_c.mp3" },
+      { "name": "الطابع الرابع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_15_d.mp3" },
+      { "name": "الطابع الخامس", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_15_e.m4a" },
+      { "name": "الطابع السادس", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_15_f.mp3" }
+    ]
+  },
+    {
+    "id": 16,
+    "baherName": "البحر التاسع",
+    "title": "ألف قبل لامين",
+    "txtPath": "assets/files/seanine/poem_16.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_16_a.mp3" }
+    ]
+  },
+    {
+    "id": 17,
+    "baherName": "البحر التاسع",
+    "title": "إذا غلب الوجد والافتضاح",
+    "txtPath": "assets/files/seanine/poem_17.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_17_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_17_b.mp3" }
+    ]
+  },
+    {
+    "id": 18,
+    "baherName": "البحر التاسع",
+    "title": "جيناكم جيناكم",
+    "txtPath": "assets/files/seanine/poem_18.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_18_a.mp3" }
+    ]
+  },
+    {
+    "id": 19,
+    "baherName": "البحر التاسع",
+    "title": "صفت أوقاتنا لما",
+    "txtPath": "assets/files/seanine/poem_19.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_19_a.m4a" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_19_b.mp3" }
+    ]
+  },
+  {
+    "id": 20,
+    "baherName": "البحر التاسع",
+    "title": "حبيبي إنني هائم",
+    "txtPath": "assets/files/seanine/poem_20.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_20_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_20_b.mp3" }
+    ]
+  },
+  {
+    "id": 21,
+    "baherName": "البحر التاسع",
+    "title": "لما بدت أسراره",
+    "txtPath": "assets/files/seanine/poem_21.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_21_a.mp3" }
+      ]
+  },
+  {
+    "id": 22,
+    "baherName": "البحر التاسع",
+    "title": "أفق من رقدة السكر",
+    "txtPath": "assets/files/seanine/poem_22.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_22_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_22_b.m4a" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_22_c.mp3" },
+      { "name": "الطابع الرابع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_22_d.m4a" }
+    ]
+  },
+    {
+    "id": 23,
+    "baherName": "البحر التاسع",
+    "title": "سقانى ثم حيانى",
+    "txtPath": "assets/files/seanine/poem_23.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_23_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_23_b.mp3" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_23_c.m4a" },
+      { "name": "الطابع الرابع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_23_d.mp3" },
+      { "name": "الطابع الخامس", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_23_e.mp3" },
+      { "name": "الطابع السادس", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_23_f.m4a" }
+    ]
+  },
+    {
+    "id": 24,
+    "baherName": "البحر التاسع",
+    "title": "يا سيدي كن منجدى",
+    "txtPath": "assets/files/seanine/poem_24.txt",
+    "audioVariants": [
+      { "name":"الطابع الاول", "path":"https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_24_c.m4a"}
+    ]
+  },
+    {
+    "id": 25,
+    "baherName": "البحر التاسع",
+    "title": "إلزم باب ربك",
+    "txtPath": "assets/files/seanine/poem_25.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_25_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_25_b.mp3" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_25_c.mp3" }
+    ]
+  },
+    {
+    "id": 26,
+    "baherName": "البحر التاسع",
+    "title": "يا عليما بالخفايا",
+    "txtPath": "assets/files/seanine/poem_26.txt",
+    "audioVariants": [
+      { "name":"الطابع الاول", "path":"https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_26_a.mp3"}
+    ]
+  },
+    {
+    "id": 27,
+    "baherName": "البحر التاسع",
+    "title": "حب طه خير زادي",
+    "txtPath": "assets/files/seanine/poem_27.txt",
+    "audioVariants": [
+      { "name":"الطابع الاول", "path":"https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_27_a.mp3"},
+      { "name":"الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_27_b.mp3"}
+
+    ]
+  },
+    {
+    "id": 28,
+    "baherName": "البحر التاسع",
+    "title": "إن ألطاف إلهي",
+    "txtPath": "assets/files/seanine/poem_28.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_28_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_28_b.mp3" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_28_c.mp3" }
+    ]
+  },
+  {
+    "id": 29,
+    "baherName": "البحر التاسع",
+    "title": "نسمات الحي هبت",
+    "txtPath": "assets/files/seanine/poem_29.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_29_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_29_b.mp3" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_29_c.mp3" }
+    ]
+  },
+  {
+    "id": 30,
+    "baherName": "البحر التاسع",
+    "title": "يا ساكنين المنحني",
+    "txtPath": "assets/files/seanine/poem_30.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_30_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_30_b.mp3" }
+    ]
+  },
+  {
+    "id": 31,
+    "baherName": "البحر التاسع",
+    "title": "حاسبونا فدققوا",
+    "txtPath": "assets/files/seanine/poem_31.txt",
+    "audioVariants": []
+  },
+    {
+    "id": 32,
+    "baherName": "البحر التاسع",
+    "title": "جلالة كم جلت قلوباً",
+    "txtPath": "assets/files/seanine/poem_32.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_32_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_32_a.m4a" }
+    ]
+  },
+    {
+    "id": 33,
+    "baherName": "البحر التاسع",
+    "title": "رأيت الهلال ووجه الحبيب",
+    "txtPath": "assets/files/seanine/poem_33.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_33_a.mp3" }
+    ]
+  },
+    {
+    "id": 34,
+    "baherName": "البحر التاسع",
+    "title": "أتاني زماني بما أرتضى",
+    "txtPath": "assets/files/seanine/poem_34.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_34_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_34_b.mp3" }
+    ]
+  },
+    {
+    "id": 35,
+    "baherName": "البحر التاسع",
+    "title": "إن جبرتم كسر قلبي",
+    "txtPath": "assets/files/seanine/poem_35.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_35_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_35_b.mp3" }
+    ]
+  },
+    {
+    "id": 36,
+    "baherName": "البحر التاسع",
+    "title": "يا آل طه إنني",
+    "txtPath": "assets/files/seanine/poem_36.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_36_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_36_b.mp3" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_36_c.mp3" },
+      { "name": "الطابع الرابع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_36_d.mp3" },
+      { "name": "الطابع الخامس", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_36_e.mp3" },
+      { "name": "الطابع السادس", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_36_f.mp3" }
+    ]
+  },
+    {
+    "id": 37,
+    "baherName": "البحر التاسع",
+    "title": "عن حماكم لست أنصرف",
+    "txtPath": "assets/files/seanine/poem_37.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_37_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_37_b.mp3" }
+    ]
+  },
+  {
+    "id": 38,
+    "baherName": "البحر التاسع",
+    "title": "شربت مدامة أهل الصفا",
+    "txtPath": "assets/files/seanine/poem_38.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_38_a.m4a" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_38_b.mp3" }
+    ]
+  },
+  {
+    "id": 39,
+    "baherName": "البحر التاسع",
+    "title": "على العقيق اجتمعنا",
+    "txtPath": "assets/files/seanine/poem_39.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_39_a.mp3" },
+      { "name":"الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_39_b.mp3"}
+    ]
+  },
+    {
+    "id": 40,
+    "baherName": "البحر التاسع",
+    "title": "يا كامل الأوصاف",
+    "txtPath": "assets/files/seanine/poem_40.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_40_a.mp3" }
+    ]
+  },
+    {
+    "id": 41,
+    "baherName": "البحر التاسع",
+    "title": "أيا سيدة النسوة مددك",
+    "txtPath": "assets/files/seanine/poem_41.txt",
+    "audioVariants": []
+  },
+    {
+    "id": 42,
+    "baherName": "البحر التاسع",
+    "title": "هيَّمتني تيمتني",
+    "txtPath": "assets/files/seanine/poem_42.txt",
+    "audioVariants": []
+  },
+    {
+    "id": 43,
+    "baherName": "البحر التاسع",
+    "title": "أيا عرب وادي النقا يا كرام",
+    "txtPath": "assets/files/seanine/poem_43.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_43_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_43_b.mp3" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_43_c.m4a" },
+      { "name":"الطابع الرابع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seanine/poem_43_d.mp3" }
+    ]
+  }
+]

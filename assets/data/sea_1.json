@@ -1,0 +1,215 @@
+[
+  {
+    "id": 1,
+    "baherName": "البحر الاول",
+    "title": "أبداً تحن إليكم الأرواح",
+    "txtPath": "assets/files/seaone/poem_1.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_1_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_1_b.m4a" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_1_c.mp3" },
+      { "name": "الطابع الرابع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_1_d.mp3" }
+
+    ]
+  },
+  {
+    "id": 2,
+    "baherName": "البحر الاول",
+    "title": "أيامنا بلقائكم أفراح",
+    "txtPath": "assets/files/seaone/poem_2.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_2_a.m4a" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_2_b.m4a" }
+    ]
+  },
+  {
+    "id": 3,
+    "baherName": "البحر الاول",
+    "title": "يا برق قبل وصولنا لحميثرا",
+    "txtPath": "assets/files/seaone/poem_3.txt",
+    "audioVariants": []
+  },
+  {
+    "id": 4,
+    "baherName": "البحر الاول",
+    "title": "قُم يا نديمي إِلى المدامِة واسقنا",
+    "txtPath": "assets/files/seaone/poem_4.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_4_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_4_b.mp3" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_4_c.mp3" }
+    ]
+  },
+    {
+    "id": 5,
+    "baherName": "البحر الاول",
+    "title": "قف بالخضوع وناد ربك يا هو",
+    "txtPath": "assets/files/seaone/poem_5.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_5_a.m4a" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_5_b.mp3" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_5_c.m4a" }
+    ]
+  },
+    {
+    "id": 6,
+    "baherName": "البحر الاول",
+    "title": "زدني بفرطِ الحبِّ فيكَ تحيُّراً",
+    "txtPath": "assets/files/seaone/poem_6.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_6_a.m4a" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_6_b.mp3" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_6_c.mp3" },
+      { "name": "الطابع الرابع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_6_d.mp3" },
+      { "name": "الطابع الخامس", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_6_e.mp3" },
+      { "name": "الطابع السادس", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_6_f.mp3" },
+      { "name": "الطابع السابع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_6_g.mp3" },
+      { "name": "الطابع الثامن", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_6_h.mp3" },
+      { "name": "الطابع التاسع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_6_j.m4a" },
+      { "name": "الطابع العاشر", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_6_k.mp3" }
+    ]
+  },
+    {
+    "id": 7,
+    "baherName": "البحر الاول",
+    "title": "عيني لغير جمالكم لا تنظر",
+    "txtPath": "assets/files/seaone/poem_7.txt",
+    "audioVariants": []
+  },
+    {
+    "id": 8,
+    "baherName": "البحر الاول",
+    "title": "قد كنت أحسب أن وصلك يُشترى",
+    "txtPath": "assets/files/seaone/poem_8.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_8_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_8_b.mp3" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_8_c.m4a" },
+      { "name": "الطابع الرابع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_8_d.mp3" },
+      { "name": "الطابع الخامس", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_8_e.mp3" },
+      { "name": "الطابع السادس", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_8_f.mp3" },
+      { "name": "الطابع السابع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_8_h.m4a" },
+      { "name": "الطابع الثامن", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_8_j.mp3" }
+    ]
+  },
+    {
+    "id": 9,
+    "baherName": "البحر الاول",
+    "title": "كُشِفَ الحِجابُ عن الجَمالِ الباقي",
+    "txtPath": "assets/files/seaone/poem_9.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_9_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_9_b.mp3" }
+    ]
+  },
+    {
+    "id": 10,
+    "baherName": "البحر الاول",
+    "title": "يامن يرى ما في الضميرِ ويسمعُ",
+    "txtPath": "assets/files/seaone/poem_10.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_10_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_10_b.m4a" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_10_c.m4a" }
+    ]
+  },
+    {
+    "id": 11,
+    "baherName": "البحر الاول",
+    "title": "سَلِّم أُمورك لِلحَكيم العالِم",
+    "txtPath": "assets/files/seaone/poem_11.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_11_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_11_b.m4a" }
+    ]
+  },
+    {
+    "id": 12,
+    "baherName": "البحر الاول",
+    "title": "سَكَنَ الفُؤَادُ فَعِشْ هَنِيئاً يا جَسَدْ",
+    "txtPath": "assets/files/seaone/poem_12.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_12_a.mp3"}
+    ]
+  },
+    {
+    "id": 13,
+    "baherName": "البحر الاول",
+    "title": "قلبي يحدثني بأنك متلفي",
+    "txtPath": "assets/files/seaone/poem_13.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_13_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_13_b.mp3" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_13_c.mp3" }
+    ]
+  },
+    {
+    "id": 14,
+    "baherName": "البحر الاول",
+    "title": "اللهَ قل وذر الوجود وما حوى",
+    "txtPath": "assets/files/seaone/poem_14.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_14_a.mp3"}
+    ]
+  },
+    {
+    "id": 15,
+    "baherName": "البحر الاول",
+    "title": "أصبحت ضيف الله في دار الرضا",
+    "txtPath": "assets/files/seaone/poem_15.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_15_a.mp3"},
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_15_b.m4a" }
+    ]
+  },
+    {
+    "id": 16,
+    "baherName": "البحر الاول",
+    "title": "لذ بالكرام الأحسنين ومحسن",
+    "txtPath": "assets/files/seaone/poem_16.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_16_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_16_b.m4a" }
+    ]
+  },
+    {
+    "id": 17,
+    "baherName": "البحر الاول",
+    "title": "يا سيد السادات جئتك قاصداً",
+    "txtPath": "assets/files/seaone/poem_17.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_17_a.m4a"}
+    ]
+  },
+    {
+    "id": 18,
+    "baherName": "البحر الاول",
+    "title": "قسماً بنور المصطفى وجماله",
+    "txtPath": "assets/files/seaone/poem_18.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_18_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaone/poem_18_b.mp3" }
+    ]
+  },
+    {
+    "id": 19,
+    "baherName": "البحر الاول",
+    "title": "يا راحلينَ إلى منىً بقيادي",
+    "txtPath": "assets/files/seaone/poem_19.txt",
+    "audioVariants": []
+  },
+    {
+    "id": 20,
+    "baherName": "البحر الاول",
+    "title": "أنا في جوارك يا بن آمنة",
+    "txtPath": "assets/files/seaone/poem_20.txt",
+    "audioVariants": []
+  },
+  {
+    "id": 21,
+    "baherName": "البحر الاول",
+    "title": "بالله يا بنت الكرام تعطفي",
+    "txtPath": "assets/files/seaone/poem_21.txt",
+    "audioVariants": []
+  }
+]

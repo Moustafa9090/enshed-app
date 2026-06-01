@@ -1,0 +1,88 @@
+[
+  {
+    "id": 1,
+    "baherName": "البحر السابع",
+    "title": "انتبه من كل نوم أغفلك",
+    "txtPath": "assets/files/seaseven/poem_1.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaseven/poem_1_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaseven/poem_1_b.mp3" }
+    ]
+  },
+  {
+    "id": 2,
+    "baherName": "البحر السابع",
+    "title": "هذه أنوار ليلى قد بدت",
+    "txtPath": "assets/files/seaseven/poem_2.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaseven/poem_2_a.mp3" }
+    ]
+  },
+  {
+    "id": 3,
+    "baherName": "البحر السابع",
+    "title": "الليالى أسعفتنا بالمنى",
+    "txtPath": "assets/files/seaseven/poem_3.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaseven/poem_3_a.m4a" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaseven/poem_3_b.mp3" }
+    ]
+  },
+  {
+    "id": 4,
+    "baherName": "البحر السابع",
+    "title": "سائق الأظعان يطوى البيد طى",
+    "txtPath": "assets/files/seaseven/poem_4.txt",
+    "audioVariants": []
+  },
+    {
+    "id": 5,
+    "baherName": "البحر السابع",
+    "title": "أيها الخاطبُ معنى حسنِنَا",
+    "txtPath": "assets/files/seaseven/poem_5.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaseven/poem_5_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaseven/poem_5_b.mp3" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaseven/poem_5_c.mp3" }
+    ]
+  },
+    {
+    "id": 6,
+    "baherName": "البحر السابع",
+    "title": "إن تهتكنا عليكم لا نلام",
+    "txtPath": "assets/files/seaseven/poem_6.txt",
+    "audioVariants": []
+  },
+    {
+    "id": 7,
+    "baherName": "البحر السابع",
+    "title": "قل لمن طاف بكاسات الصفا",
+    "txtPath": "assets/files/seaseven/poem_7.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaseven/poem_7_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaseven/poem_7_b.m4a" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seaseven/poem_7_c.mp3" }
+    ]
+  },
+    {
+    "id": 8,
+    "baherName": "البحر السابع",
+    "title": "يا غزالا بالبهي ما أجملك",
+    "txtPath": "assets/files/seaseven/poem_8.txt",
+    "audioVariants": []
+  },
+    {
+    "id": 9,
+    "baherName": "البحر السابع",
+    "title": "يا رسول الله يا جد الحسين",
+    "txtPath": "assets/files/seaseven/poem_9.txt",
+    "audioVariants": []
+  },
+    {
+    "id": 10,
+    "baherName": "البحر السابع",
+    "title": "يا نديمي فه بآه إن آه",
+    "txtPath": "assets/files/seaseven/poem_10.txt",
+    "audioVariants": []
+  }
+]

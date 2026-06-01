@@ -1,0 +1,282 @@
+[
+  {
+    "id": 1,
+    "baherName": "البحر الثاني",
+    "title": "أَطِعْ أَمُرِنًّا نَرْفَعُ لِأَجَلَّكَ حُجُبُنَا",
+    "txtPath": "assets/files/seatwo/poem_1.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_1_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_1_b.mp3" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_1_c.m4a" },
+      { "name": "الطابع الرابع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_1_d.mp3" },
+      { "name": "الطابع الخامس", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_1_e.mp3" },
+      { "name": "الطابع السادس", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_1_f.mp3" }
+    ]
+  },
+  {
+    "id": 2,
+    "baherName": "البحر الثاني",
+    "title": "تَمَسَّك بِأَذْيَالِ الْمَحَبَّةِ وَاِغْتَّنِمْ",
+    "txtPath": "assets/files/seatwo/poem_2.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_2_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_2_b.mp3" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_2_c.mp3" },
+      { "name": "الطابع الرابع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_2_d.mp3" }
+    ]
+  },
+  {
+    "id": 3,
+    "baherName": "البحر الثاني",
+    "title": "أَيَا خَجلَتي مِنهُ إذا هُوَ قَالَ لِي",
+    "txtPath": "assets/files/seatwo/poem_3.txt",
+    "audioVariants": [
+    {"name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_3_a.m4a"}
+    ]
+  },
+  {
+    "id": 4,
+    "baherName": "البحر الثاني",
+    "title": "وَمَنْ جَاءَنَا طَوعَاً رَفَعْنَاهُ رُتْبَةً",
+    "txtPath": "assets/files/seatwo/poem_4.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_4_a.mp3" }
+
+    ]
+  },
+    {
+    "id": 5,
+    "baherName": "البحر الثاني",
+    "title": "وانى لمستغنٍ عن الكون",
+    "txtPath": "assets/files/seatwo/poem_5.txt",
+    "audioVariants": []
+  },
+    {
+    "id": 6,
+    "baherName": "البحر الثاني",
+    "title": "إِذا رُمتَ مِن لَيلى عَلى البُعدِ نَظرَةً",
+    "txtPath": "assets/files/seatwo/poem_6.txt",
+    "audioVariants": []
+  },
+    {
+    "id": 7,
+    "baherName": "البحر الثاني",
+    "title": "شربنا على ذكرِ الحبيبِ مدامةً",
+    "txtPath": "assets/files/seatwo/poem_7.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_7_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_7_b.mp3" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_7_c.mp3" },
+      { "name": "الطابع الرابع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_7_d.amr" },
+      { "name": "الطابع الخامس", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_7_e.mp3" },
+      { "name": "الطابع السادس", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_7_f.mp3" }
+    ]
+  },
+    {
+    "id": 8,
+    "baherName": "البحر الثاني",
+    "title": "توسلت بالهادي البشير محمد",
+    "txtPath": "assets/files/seatwo/poem_8.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_8_a.m4a" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_8_b.mp3" }
+    ]
+  },
+    {
+    "id": 9,
+    "baherName": "البحر الثاني",
+    "title": "يحركنا ذكر الأحاديث عنكموا",
+    "txtPath": "assets/files/seatwo/poem_9.txt",
+    "audioVariants": []
+  },
+    {
+    "id": 10,
+    "baherName": "البحر الثاني",
+    "title": "نسخْتُ بحُبّي آية َ العِشقِ من قبلي",
+    "txtPath": "assets/files/seatwo/poem_10.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_10_a.mp3" }
+    ]
+  },
+    {
+    "id": 11,
+    "baherName": "البحر الثاني",
+    "title": "إذا لم يكن معنى حديثك لي يروى",
+    "txtPath": "assets/files/seatwo/poem_11.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_11_a.mp3" }
+    ]
+  },
+    {
+    "id": 12,
+    "baherName": "البحر الثاني",
+    "title": "إذا لم أجد صبرا لجأت إلى الشكوى",
+    "txtPath": "assets/files/seatwo/poem_12.txt",
+    "audioVariants": []
+  },
+    {
+    "id": 13,
+    "baherName": "البحر الثاني",
+    "title": "إلى المركز الأعلى حنين ذوي الفنا",
+    "txtPath": "assets/files/seatwo/poem_13.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_12_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_12_b.aac" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_12_c.m4a" },
+      { "name": "الطابع الرابع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_12_d.m4a" },
+      { "name": "الطابع الخامس", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_12_e.mp3" }    
+    ]
+  },
+    {
+    "id": 14,
+    "baherName": "البحر الثاني",
+    "title": "تملَّكتموا عقلي وطرفي ومسمَعي",
+    "txtPath": "assets/files/seatwo/poem_14.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_13_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_13_b.m4a" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_13_c.m4a" },
+      { "name": "الطابع الرابع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_13_d.m4a" },
+      { "name": "الطابع الخامس", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_13_e.mp3" }
+    ]
+  },
+    {
+    "id": 15,
+    "baherName": "البحر الثاني",
+    "title": "سلَامٌ عَلَى طَيِّبَةٍ سلَامٌ عَلَى الْحَرَمِ",
+    "txtPath": "assets/files/seatwo/poem_15.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_14_a.mp3" }
+    ]
+  },
+    {
+    "id": 16,
+    "baherName": "البحر الثاني",
+    "title": "تواضع لرب العرش علك ترفع",
+    "txtPath": "assets/files/seatwo/poem_16.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_15_a.m4a" }
+    ]
+  },
+    {
+    "id": 17,
+    "baherName": "البحر الثاني",
+    "title": "وإن ساعد المقدور",
+    "txtPath": "assets/files/seatwo/poem_17.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_16_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_16_b.m4a" }
+    ]
+  },
+    {
+    "id": 18,
+    "baherName": "البحر الثاني",
+    "title": "على باب من أهوى يطيب التخضع",
+    "txtPath": "assets/files/seatwo/poem_18.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_17_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_17_b.mp3" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_17_c.mp3" }
+    ]
+  },
+    {
+    "id": 19,
+    "baherName": "البحر الثاني",
+    "title": "شربتُ شرابَ السرِّ من خمرةِ الصَّفا",
+    "txtPath": "assets/files/seatwo/poem_19.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_18_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_18_b.mp3" }
+    ]
+  },
+    {
+    "id": 20,
+    "baherName": "البحر الثاني",
+    "title": "أشاهدُ معنَى حُسْنكُمْ فَيَلَذُّ لي",
+    "txtPath": "assets/files/seatwo/poem_20.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_19_a.mp3" }
+    ]
+  },
+  {
+    "id": 21,
+    "baherName": "البحر الثاني",
+    "title": "فليتك تحلو والحياة مريرة",
+    "txtPath": "assets/files/seatwo/poem_21.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_20_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_20_b.mp3" }
+    ]
+  },
+    {
+    "id": 22,
+    "baherName": "البحر الثاني",
+    "title": "أعندك من ليلى",
+    "txtPath": "assets/files/seatwo/poem_22.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_21_a.m4a" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_21_b.mp3" }
+    ]
+  },
+  {
+    "id": 23,
+    "baherName": "البحر الثاني",
+    "title": "بحق أياديكم",
+    "txtPath": "assets/files/seatwo/poem_23.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_22_a.mp3" }
+    ]
+  },
+    {
+    "id": 24,
+    "baherName": "البحر الثاني",
+    "title": "يا غصن نقا مكللاً بالذهب",
+    "txtPath": "assets/files/seatwo/poem_24.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_23_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_23_b.mp3" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_23_c.mp3" },
+      { "name": "الطابع الرابع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_23_d.m4a" }
+    ]
+  },
+    {
+    "id": 25,
+    "baherName": "البحر الثاني",
+    "title": "سبيت الوري طراً وأنت محجب",
+    "txtPath": "assets/files/seatwo/poem_25.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_24_a.m4a" }
+    ]
+  },
+    {
+    "id": 26,
+    "baherName": "البحر الثاني",
+    "title": "تزود من التقوى فإنك لا تدري",
+    "txtPath": "assets/files/seatwo/poem_26.txt",
+    "audioVariants": []
+  },
+{
+    "id": 27,
+    "baherName": "البحر الثاني",
+    "title": "تذلل لمن تهوى فليس الهوى سهل",
+    "txtPath": "assets/files/seatwo/poem_27.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_26_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_26_b.mp3" },
+      { "name": "الطابع الثالث", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_26_c.m4a" },
+      { "name": "الطابع الرابع", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_26_d.mp3" },
+      { "name": "الطابع الخامس", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_26_e.m4a" },
+      { "name": "الطابع السادس", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_26_f.mp3" }
+    ]
+  },
+{
+    "id": 28,
+    "baherName": "البحر الثاني",
+    "title": "هو الحب فاسلم بالحشا",
+    "txtPath": "assets/files/seatwo/poem_28.txt",
+    "audioVariants": [
+      { "name": "الطابع الاول", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_27_a.mp3" },
+      { "name": "الطابع الثاني", "path": "https://enshed-audio-proxy.mostafaahammam657.workers.dev/seatwo/poem_27_b.mp3" }
+    ]
+  }
+]

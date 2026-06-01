@@ -1,0 +1,11 @@
+[
+  { "id": 1, "name": "البحر الأول", "path": "assets/data/sea_1.json" },
+  { "id": 2, "name": "البحر الثاني", "path": "assets/data/sea_2.json" },
+  { "id": 3, "name": "البحر الثالث", "path": "assets/data/sea_3.json" },
+  { "id": 4, "name": "البحر الرابع", "path": "assets/data/sea_4.json" },
+  { "id": 5, "name": "البحر الخامس", "path": "assets/data/sea_5.json" },
+  { "id": 6, "name": "البحر السادس", "path": "assets/data/sea_6.json" },
+  { "id": 7, "name": "البحر السابع", "path": "assets/data/sea_7.json" },
+  { "id": 8, "name": "البحر الثامن", "path": "assets/data/sea_8.json" },
+  { "id": 9, "name": "البحر التاسع", "path": "assets/data/sea_9.json" }
+]

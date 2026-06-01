@@ -1,0 +1,39 @@
+name: iOS Test Build
+
+# هنا بنقول لجيت هاب: اشتغل أول ما أعمل Push (رفع) للكود على فرع main
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build_ios:
+    # بنطلب من جيت هاب يفتح سيرفر ماك أحدث نسخة
+    runs-on: macos-latest
+
+    steps:
+    # 1. سحب الكود من المستودع بتاعك لداخل السيرفر
+    - name: Checkout Repository
+      uses: actions/checkout@v3
+
+    # 2. تجهيز لغة جافا (مهمة لبيئة العمل)
+    - name: Set up Java
+      uses: actions/setup-java@v3
+      with:
+        distribution: 'zulu'
+        java-version: '17'
+
+    # 3. تثبيت فلاتر على سيرفر الماك الافتراضي
+    - name: Set up Flutter
+      uses: subosito/flutter-action@v2
+      with:
+        channel: 'stable' # بيجيب النسخة المستقرة
+
+    # 4. تحميل مكتبات المشروع (Dependencies)
+    - name: Install Project Dependencies
+      run: flutter pub get
+
+    # 5. أمر بناء الأيفون السحري للتأكد إن الكود سليم 100% ومفيهوش كراشات
+    - name: Build iOS App
+      run: flutter build ios --no-codesign
