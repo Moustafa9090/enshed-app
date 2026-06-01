@@ -34,13 +34,13 @@ jobs:
     - name: Install Project Dependencies
       run: flutter pub get
 
-    # 5. التعديل هنا: أمر بناء نسخة الأيفون الحقيقية بصيغة أرشيف (بدون تشفير)
+    # 5. أمر بناء نسخة الأيفون الحقيقية بصيغة أرشيف (بدون تشفير)
     - name: Build iOS Archive
       run: flutter build ipa --no-codesign
 
-    # 6. إضافة خطوة الرفع السحرية عشان تقدر تحمل ملف الـ IPA من جيت هاب
+    # 6. التعديل تم هنا: جلب فولدر الـ ios كامل لضمان رفع ناتج البناء أياً كان امتداده
     - name: Upload IPA Artifact
       uses: actions/upload-artifact@v4
       with:
         name: Enshed-iOS-App
-        path: build/ios/ipa/*.ipa
+        path: build/ios/
